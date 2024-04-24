@@ -107,3 +107,6 @@ public final class MyPlugin extends JavaPlugin {
     }
 }
 ```
+
+
+[InvLib - Inventory Function](https://github.com/kyungmin08g/invlib/wiki/InvLib-%E2%80%90-Inventory-Function)
