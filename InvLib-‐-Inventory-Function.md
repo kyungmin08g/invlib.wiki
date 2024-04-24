@@ -28,7 +28,7 @@ InvLib.openFrame(player, invLib);
 ```
 
 
-## list Function
+### list Function
 
 ```java
 list(item, onClickEvent -> {
