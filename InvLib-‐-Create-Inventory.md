@@ -44,7 +44,7 @@ public static void newInventory(Player player) {
 }
 ```
 
-**인벤토리 열기**
+## 인벤토리 열기
 
 ```java
 InvLib.openFrame(player, inventory);
@@ -52,7 +52,7 @@ InvLib.openFrame(player, inventory);
 
 위 코드의 `inventory` 대신에 전에 제작한 `invLib`을 넣으면 됩니다. `player`대신에 인벤토리가 열릴 플레이어 객체를 넣으면 됩니다.
 
-**완성 예시**
+## 완성 예시
 
 플레이어가 명령어창에 /open이라고 입력하면 플레이어에게 인벤토리를 보여주고 해당 좌표에 있는 아이템을 클릭 시 해당 아이템의 타입을 알려주는 코드입니다.
 
@@ -109,4 +109,4 @@ public final class MyPlugin extends JavaPlugin {
 ```
 
 
-**[InvLib - Inventory Function](https://github.com/kyungmin08g/invlib/wiki/InvLib-%E2%80%90-Inventory-Function)**
+### [InvLib - Inventory Function](https://github.com/kyungmin08g/invlib/wiki/InvLib-%E2%80%90-Inventory-Function)
