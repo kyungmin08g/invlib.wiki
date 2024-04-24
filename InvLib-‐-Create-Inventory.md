@@ -5,7 +5,7 @@ InvLib로 인벤토리 만드는 방법은 다음과 같다
 ```java
 InvLib invLib = InvLib.frame(lines, Component.text(title), init);
 ```
-위 코드의 lines 대신에 원하는 인벤토리의 세로줄의 개수를 넣으세요. 모든 가로줄의 개수는 9입니다. 그리고 title 대신에 원하는 인벤토리의 이름을 넣으세요.
+위 코드의 `lines` 대신에 원하는 인벤토리의 세로줄의 개수를 넣으세요. 모든 가로줄의 개수는 9입니다. 그리고 `title` 대신에 원하는 인벤토리의 이름을 넣으세요.
 
 --
 
@@ -52,7 +52,7 @@ public static void newInventory(Player player) {
 InvLib.openFrame(player, inventory);
 ```
 
-위 코드의 inventory 대신에 전에 제작한 invLib을 넣으면 됩니다. `player`대신에 인벤토리가 열릴 플레이어 객체를 넣으면 됩니다.
+위 코드의 `inventory` 대신에 전에 제작한 `invLib`을 넣으면 됩니다. `player`대신에 인벤토리가 열릴 플레이어 객체를 넣으면 됩니다.
 
 **완성 예시**
 
