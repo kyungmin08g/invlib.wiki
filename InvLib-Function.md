@@ -21,5 +21,5 @@ InvLib invLib = InvLib.frame(lines, Component.text(title), () -> {
 });
 ```
 
-* `x`대신에 x좌표 넣고, `y`대신에 y좌표 입력하세요. 
-* `item`대신에 해당 좌표에 원하는 아이템을 입력하세요.
+* `x`에 해당 x좌표 넣고, `y`에 해당 y좌표 넣으시면됩니다. 
+* `item`에는 해당 좌표에 원하는 아이템을 입력하세요.
