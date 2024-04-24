@@ -31,3 +31,15 @@ slot(x, y, item, onClickEvent -> {
 ```
 
 * `onClickEvent`에는 클릭했을 떄 이벤트를 입력해주시면됩니다. 만약 클릭 이벤트를 적용하고 싶지 않다면 `onClickEvent`에 `null`을 입력하세요.
+
+***예시***
+
+public static void newInventory(Player player) {
+    ItemStack item = new ItemStack(Material.DIAMOND);
+
+    InvLib.frame(6, Component.text("인벤토리"), () -> {
+       slot(4, 2, item, onClickEvent -> {
+           player.sendMessage(item.getType() + "을 클릭함");
+       });
+    });
+}
