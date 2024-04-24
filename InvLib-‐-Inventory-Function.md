@@ -1,3 +1,4 @@
+인벤토리 열림(InventoryOpenEvent)과 닫힘(InventoryCloseEvent) 이벤트 제외하고 모든 이벤트는 취소됩니다. 예를 들어, 아이템을 클릭했을 때, 아이템은 잡히거나, 움직이거나, 버려지지 않습니다.
 
 ```java
 InvLib invLib = InvLib.frame(lines, Component.text(title), () -> {
