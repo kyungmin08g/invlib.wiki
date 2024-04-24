@@ -15,6 +15,7 @@ InvLib에서 좌표 표기 방식은 일반적인 좌표평면과 같습니다. 
 
 <img width="667" alt="InvLib-Inventory" src="https://github.com/kyungmin08g/invlib/assets/150446712/0c8f8ba0-5b77-4eb2-bb45-fdae60d9c3c6">
 
+
 ```java
 InvLib invLib = InvLib.frame(lines, Component.text(title), () -> {
     slot(x, y, item, clickEvent);
