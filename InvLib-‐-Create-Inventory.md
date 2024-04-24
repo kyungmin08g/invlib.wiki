@@ -56,7 +56,7 @@ InvLib.openFrame(player, inventory);
 
 **완성 예시**
 
-플레이어가 명령어창에 /open이라고 입력하면 플레이어에게 인벤토리를 보여주는 코드입니다.
+플레이어가 명령어창에 /open이라고 입력하면 플레이어에게 인벤토리를 보여주고 해당 좌표에 있는 아이템을 클릭 시 해당 아이템의 타입을 알려주는 코드입니다.
 
 ```java
 package io.github.invlib;
