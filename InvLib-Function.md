@@ -15,9 +15,10 @@ InvLib에서 좌표 표기 방식은 일반적인 좌표평면과 같습니다. 
 
 <img width="667" alt="InvLib-Inventory" src="https://github.com/kyungmin08g/invlib/assets/150446712/0c8f8ba0-5b77-4eb2-bb45-fdae60d9c3c6">
 
-
 ```java
 InvLib invLib = InvLib.frame(lines, Component.text(title), () -> {
     slot(x, y, item, clickEvent);
 });
 ```
+
+x대신에 x좌표 넣고, y대신에 y좌표 넣으시면됩니다. `item`대신에 해당 좌표에 원하는 아이템을 입력하세요.
