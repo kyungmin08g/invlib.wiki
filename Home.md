@@ -3,8 +3,6 @@
   ##### 2. git clone https://github.com/kyungmin08g/invlib.git 입력
   ##### 3. 프로젝트에 아래와 같은 방법으로 의존성 주입
 
----
-
 #### Gradle
 
 ```java
@@ -19,4 +17,4 @@ dependencies {
 }
 ```
 
-[###주요 기능](https://github.com/kyungmin08g/invlib/wiki/주요-기능)
+[주요 기능](https://github.com/kyungmin08g/invlib/wiki/주요-기능)
