@@ -18,6 +18,5 @@ dependencies {
     implementation "io.github.invlib.kyungmin08g:invlib-api:<version>"
 }
 ```
----
 
-[주요 기능](https://github.com/kyungmin08g/invlib/wiki/주요-기능)
+[###주요 기능](https://github.com/kyungmin08g/invlib/wiki/주요-기능)
