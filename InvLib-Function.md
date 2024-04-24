@@ -12,3 +12,4 @@ InvLib invLib = InvLib.frame(lines, Component.text(title), init);
 **아이템 설정**
 
 InvLib에서 좌표 표기 방식은 일반적인 좌표평면과 같습니다. 왼쪽 위에서 오른쪽으로 갈수록 x좌표값은 증가하고, 위로 갈수록 y좌표값이 증가합니다.
+<img width="452" alt="InvLib-Invetory" src="https://github.com/kyungmin08g/invlib/assets/150446712/2700717d-b589-4526-a931-b8b47196ddcd">
