@@ -54,6 +54,8 @@ InvLib.openFrame(player, inventory);
 
 위 코드의 inventory 대신에 전에 제작한 invLib을 넣으면 됩니다. `player`대신에 인벤토리가 열릴 플레이어 객체를 넣으면 됩니다.
 
+**완성 예시**
+
 ```java
 package io.github.invlib;
 
