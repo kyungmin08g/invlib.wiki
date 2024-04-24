@@ -53,3 +53,55 @@ InvLib.openFrame(player, inventory);
 ```
 
 위 코드의 inventory 대신에 전에 제작한 invLib을 넣으면 됩니다. `player`대신에 인벤토리가 열릴 플레이어 객체를 넣으면 됩니다.
+
+```java
+package io.github.invlib;
+
+import io.github.invlib.lib.InvLib;
+import net.kyori.adventure.text.Component;
+import org.bukkit.Bukkit;
+import org.bukkit.Material;
+import org.bukkit.command.Command;
+import org.bukkit.command.CommandSender;
+import org.bukkit.entity.Player;
+import org.bukkit.inventory.ItemStack;
+import org.bukkit.plugin.java.JavaPlugin;
+import org.jetbrains.annotations.NotNull;
+
+import static io.github.invlib.lib.InvLib.*;
+
+public final class MyPlugin extends JavaPlugin {
+
+    ItemStack item = new ItemStack(Material.DIAMOND_SHOVEL);
+
+    @Override
+    public void onEnable() {
+        Bukkit.getServer().getPluginCommand("open").setExecutor(this);
+    }
+
+    @Override
+    public boolean onCommand(@NotNull CommandSender sender, @NotNull Command command, @NotNull String label, @NotNull String[] args) {
+        if (sender instanceof Player player && command.getName().equals("open")) {
+            InvLib invLib = InvLib.frame(6, Component.text("인벤토리"), () -> {
+                slot(3, 2, item, onClickEvent -> {
+                    player.sendMessage(item.getType() + "을 클릭함");
+                });
+
+                slot(6, 2, item, onClickEvent -> {
+                    player.sendMessage(item.getType() + "을 클릭함");
+                });
+            });
+            InvLib.openFrame(player, invLib);
+
+            return true;
+        }
+
+        return false;
+    }
+
+    @Override
+    public void onDisable() {
+
+    }
+}
+```
