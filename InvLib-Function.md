@@ -26,8 +26,8 @@ InvLib invLib = InvLib.frame(lines, Component.text(title), () -> {
 
 ```java
 slot(x, y, item, onClickEvent -> {
-    // code..
+    // 해당 좌표에 있는 아이템을 클릭했을 때 실행할 코드..
 });
 ```
 
-* `clickEvent`에는 클릭했을 떄 이벤트를 입력해주시면됩니다. 만약 클릭 이벤트를 적용하고 싶지 않다면 `onClickEvent`에 `null`을 입력하세요.
+* `onClickEvent`에는 클릭했을 떄 이벤트를 입력해주시면됩니다. 만약 클릭 이벤트를 적용하고 싶지 않다면 `onClickEvent`에 `null`을 입력하세요.
