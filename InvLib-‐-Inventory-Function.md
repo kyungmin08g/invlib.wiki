@@ -26,3 +26,14 @@ InvLib invLib = InvLib.frame(lines, Component.text(title), () -> {
 });
 InvLib.openFrame(player, invLib);
 ```
+
+
+**list Function**
+
+```java
+list(item, onClickEvent -> {
+    // 채워진 아이템을 클릭했을 때 실행할 코드..
+});
+```
+
+`list()`함수는 인벤토리의 모든 슬롯에 해당 아이템을 추가합니다. 위 코드에서 `item`대신 원하는 아이템을 넣으면되고 `onClickEvent`를 적용하고 싶지 않다면 `null`을 입력하면된다.
