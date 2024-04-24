@@ -17,16 +17,17 @@ InvLib에서 좌표 표기 방식은 일반적인 좌표평면과 같습니다. 
 
 ```java
 InvLib invLib = InvLib.frame(lines, Component.text(title), () -> {
-    slot(x, y, item, clickEvent);
+    slot(x, y, item, onClickEvent);
 });
 ```
 
 * `x`에 해당 x좌표 넣고, `y`에 해당 y좌표 넣으시면됩니다. 
 * `item`에는 해당 좌표에 원하는 아이템을 입력하세요.
-* `clickEvent`에는 람다식으로 넣어주세요.
 
 ```java
 slot(x, y, item, onClickEvent -> {
     // code..
 });
 ```
+
+* `clickEvent`에는 클릭했을 떄 이벤트를 입력해주시면됩니다. 만약 클릭 이벤트를 적용하고 싶지 않다면 `onClickEvent`에 `null`을 입력하세요.
