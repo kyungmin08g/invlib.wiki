@@ -23,3 +23,10 @@ InvLib invLib = InvLib.frame(lines, Component.text(title), () -> {
 
 * `x`에 해당 x좌표 넣고, `y`에 해당 y좌표 넣으시면됩니다. 
 * `item`에는 해당 좌표에 원하는 아이템을 입력하세요.
+* `clickEvent`에는 람다식으로 넣어주세요.
+
+```java
+slot(x, y, item, onClickEvent -> {
+    // code..
+});
+```
