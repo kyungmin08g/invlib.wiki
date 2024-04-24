@@ -46,7 +46,7 @@ public static void newInventory(Player player) {
 }
 ```
 
-*인벤토리 열기*
+**인벤토리 열기**
 
 ```java
 InvLib.openFrame(player, inventory);
