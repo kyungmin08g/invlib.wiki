@@ -32,8 +32,9 @@ slot(x, y, item, onClickEvent -> {
 
 * `onClickEvent`에는 클릭했을 떄 이벤트를 입력해주시면됩니다. 만약 클릭 이벤트를 적용하고 싶지 않다면 `onClickEvent`에 `null`을 입력하세요.
 
-***예시***
+**예시**
 
+```java
 public static void newInventory(Player player) {
     ItemStack item = new ItemStack(Material.DIAMOND);
 
@@ -43,3 +44,4 @@ public static void newInventory(Player player) {
        });
     });
 }
+```
