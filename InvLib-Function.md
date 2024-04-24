@@ -38,7 +38,7 @@ slot(x, y, item, onClickEvent -> {
 public static void newInventory(Player player) {
     ItemStack item = new ItemStack(Material.DIAMOND);
 
-    InvLib.frame(6, Component.text("인벤토리"), () -> {
+    InvLib invLib = InvLib.frame(6, Component.text("인벤토리"), () -> {
        slot(4, 2, item, onClickEvent -> {
            player.sendMessage(item.getType() + "을 클릭함");
        });
