@@ -17,4 +17,4 @@ dependencies {
 }
 ```
 
-**[기능](https://github.com/kyungmin08g/invlib/wiki/기능)**
+**[InvLib Function](https://github.com/kyungmin08g/invlib/wiki/InvLib-Function)**
