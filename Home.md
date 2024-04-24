@@ -17,4 +17,4 @@ dependencies {
 }
 ```
 
-**[InvLib Function](https://github.com/kyungmin08g/invlib/wiki/InvLib---Create Inventory)**
+**[InvLib - Create Inventory](https://github.com/kyungmin08g/invlib/wiki/InvLib-%E2%80%90-Create-Inventory)**
