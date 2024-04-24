@@ -11,7 +11,7 @@ InvLib invLib = InvLib.frame(lines, Component.text(title), init);
 
 **아이템 설정**
 
-InvLib에서 좌표 표기 방식은 일반적인 좌표평면과 같습니다. 왼쪽 아에서 오른쪽으로 갈수록 x좌표값은 증가하고, 위로 갈수록 y좌표값이 증가합니다.
+InvLib에서 좌표 표기 방식은 일반적인 좌표평면과 같습니다. 왼쪽 아래에서 오른쪽으로 갈수록 x좌표값은 증가하고, 위로 갈수록 y좌표값이 증가합니다.
 
 <img width="667" alt="InvLib-Inventory" src="https://github.com/kyungmin08g/invlib/assets/150446712/0c8f8ba0-5b77-4eb2-bb45-fdae60d9c3c6">
 
@@ -21,4 +21,5 @@ InvLib invLib = InvLib.frame(lines, Component.text(title), () -> {
 });
 ```
 
-x대신에 x좌표 넣고, y대신에 y좌표 넣으시면됩니다. `item`대신에 해당 좌표에 원하는 아이템을 입력하세요.
+* `x`대신에 x좌표 넣고, `y`대신에 y좌표 입력하세요. 
+* `item`대신에 해당 좌표에 원하는 아이템을 입력하세요.
